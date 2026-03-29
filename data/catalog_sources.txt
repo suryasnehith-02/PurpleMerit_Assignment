@@ -1,0 +1,6 @@
+# Add one university catalog URL per line.
+# HTML or PDF links are supported.
+# Example URLs:
+# https://www.exampleuniversity.edu/catalog
+# https://www.exampleuniversity.edu/catalog/undergraduate.pdf
+
